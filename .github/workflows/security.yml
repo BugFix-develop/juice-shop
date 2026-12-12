@@ -29,7 +29,7 @@ jobs:
           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
 
   summary:
-    needs: [secret-scan, lint-dockerfile, build-and-scan, deps-scan]
+    needs: [secret-scan, lint-dockerfile, build-and-scan, deps-scan, dast-scan]
     runs-on: ubuntu-latest
     if: ${{always()}}
     env:
